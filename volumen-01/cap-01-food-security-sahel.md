@@ -1,10 +1,16 @@
 ---
 title: "Capítulo 1: Inseguridad alimentaria en el Sahel"
+volumen: 1
+capitulo: 1
 version: "v1"
-author_ai: "Qwen2.5"
+autores_ia: ["Qwen2.5"]
+revisor_ia: ""
 reviewer_human: ""
 date_draft: "2026-08-15"
-status: "draft"
+status: "borrador-blogger" # Valores: borrador-blogger | debate-discourse | aprobado-wp
+blogger_url: ""
+discourse_topic_url: ""
+wordpress_url: ""
 tags: ["food-security", "sahel", "climate"]
 ---
 
