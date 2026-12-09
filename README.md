@@ -15,7 +15,8 @@ Archivo maestro y registro auditable de los 8 volúmenes (96 capítulos) de la s
 - `volumen-01/` a `volumen-08/` — Capítulos ordenados en `kebab-case` (ej. `cap-01-tema.md`).
 
 ## Encabezado YAML estándar por capítulo
-yaml
+
+```yaml
 ---
 title: "Capítulo X: Título del capítulo"
 volumen: 1
@@ -31,3 +32,4 @@ discourse_topic_url: "forum.interconnectedworlds.com"
 wordpress_url: "interconnectedworlds.com"
 tags: ["tema-1", "tema-2"]
 ---
+```
