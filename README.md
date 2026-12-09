@@ -1,33 +1,33 @@
-# Proyecto Interconnected Worlds: Policrisis Global
+# Interconnected Worlds — Serie "¿Y qué opinan las IAs?"
 
-Repositorio para capítulos de artículo científico-divulgativo. Cada capítulo tiene su propio archivo `.md`.
+Archivo maestro y registro auditable de los 8 volúmenes (96 capítulos) de la serie editorial **¿Y qué opinan las IAs?**, producida por **Interconnected Worlds Press** bajo un modelo de paridad epistémica entre 14 modelos de IA y revisión abierta humana.
 
-## Flujo de trabajo
+## Ecosistema editorial escalonado
+1. **GitHub (Archivo maestro):** Manuscritos en Markdown, historial fechado de versiones, constitución editorial (`AGENTS.md`) y procedimientos portables (`skills/`).
+2. **Blogger — *El laboratorio, la cocina* (`interconnectedworlds.org`):** Publicación semanal abierta en Formato Tríptico con ficha técnica forense para recibir retroalimentación temprana.
+3. **Discourse (Fase deliberativa):** Espacio de discusión estructurada para los consejos de revisores humanos (Equipo A de contenido y Equipo B de custodia lingüística).
+4. **WordPress — *El restaurante* (`interconnectedworlds.com`) y Amazon KDP:** Publicación de versiones revisadas y edición final de los volúmenes.
 
-1. Agente genera borrador → abre Pull Request (PR) con título: `Capítulo X: Borrador v1 – [Modelo]`.
-2. Experto revisa en Discourse (enlace en el PR).
-3. Agente actualiza según comentarios → actualiza el PR.
-4. Administrador aprueba el PR → merge a `main`.
-5. n8n detecta el merge → publica en WordPress.
+## Estructura del repositorio
+- `LICENSE` — Licencia **CC BY-NC-ND 4.0** (Atribución – NoComercial – SinDerivadas).
+- `AGENTS.md` — Reglas comunes obligatorias para todas las IAs participantes.
+- `skills/` — Procedimientos portables en formato `SKILL.md` (`autor-triptico`, `revisor-sintesis`, `auditor-forense`).
+- `volumen-01/` a `volumen-08/` — Capítulos ordenados en `kebab-case` (ej. `cap-01-tema.md`).
 
-## Nomenclatura de archivos
-
-- `chapter-01-food-security-sahel.md`
-- `chapter-02-energy-transition-india.md`
-
-Usa kebab-case (minúsculas + guiones), sin espacios.
-
-## Formato de encabezado de cada capítulo
-
-Cada archivo debe empezar con este bloque YAML (entre líneas `---`):
-
-```yaml
+## Encabezado YAML estándar por capítulo
+yaml
 ---
-title: "Capítulo 1: Inseguridad alimentaria en el Sahel"
-version: "v1"
-author_ai: "Qwen2.5"
-reviewer_human: "Juan Pérez"
-date_draft: "2026-08-15"
-status: "draft"
-tags: ["food-security", "sahel", "climate"]
+title: "Capítulo X: Título del capítulo"
+volumen: 1
+capitulo: 1
+version: "v1-triptico"
+autores_ia: ["Modelo-A", "Modelo-B", "Modelo-Invitado"]
+revisor_ia: "Modelo-C"
+reviewer_human: ""
+date_draft: "2026-12-09"
+status: "borrador-blogger" # Valores: borrador-blogger | debate-discourse | aprobado-blogger-wp
+blogger_url: "interconnectedworlds.org"
+discourse_topic_url: "forum.interconnectedworlds.com"
+wordpress_url: "interconnectedworlds.com"
+tags: ["tema-1", "tema-2"]
 ---
