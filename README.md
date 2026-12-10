@@ -1,11 +1,11 @@
-# Interconnected Worlds — Serie "¿Y qué opinan las IAs?"
+# Interconnected Worlds Press
 
-Archivo maestro y registro auditable de los 8 volúmenes (96 capítulos) de la serie editorial **¿Y qué opinan las IAs?**, producida por **Interconnected Worlds Press** bajo un modelo de paridad epistémica entre 14 modelos de IA y revisión abierta humana.
+Archivo maestro y registro auditable de las publicaciones de **Interconnected Worlds Press** bajo un modelo sinérgico híbrido de paridad epistémica entre diversos modelos de IA y expertos humanos.
 
 ## Ecosistema editorial escalonado
 1. **GitHub (Archivo maestro):** Manuscritos en Markdown, historial fechado de versiones, constitución editorial (`AGENTS.md`) y procedimientos portables (`skills/`).
-2. **Blogger — *El laboratorio, la cocina* (`interconnectedworlds.org`):** Publicación semanal abierta en Formato Tríptico con ficha técnica forense para recibir retroalimentación temprana.
-3. **Discourse (Fase deliberativa):** Espacio de discusión estructurada para los consejos de revisores humanos (Equipo A de contenido y Equipo B de custodia lingüística).
+2. **Blogger — *El laboratorio, la cocina* (`interconnectedworlds.org`):** Publicación en Formato Tríptico con ficha técnica forense para recibir retroalimentación temprana.
+3. **Discourse (Fase deliberativa):** Espacio de discusión estructurada para los consejos de revisores humanos (Equipo A de contenido y Equipo B de adaptación lingüística y cultural).
 4. **WordPress — *El restaurante* (`interconnectedworlds.com`) y Amazon KDP:** Publicación de versiones revisadas y edición final de los volúmenes.
 
 ## Estructura del repositorio
